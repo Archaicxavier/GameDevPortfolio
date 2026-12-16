@@ -1,9 +1,9 @@
 # Xavier Probasco's Game Dev Portfolio
 
-## Term 1 Projects
+## Term 2 Projects
+### Outlast
 
-### OOP ShooterGame
 
-![]()
+![https://github.com/Archaicxavier/Outlast](Outlast)
 
 []()
