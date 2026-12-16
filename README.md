@@ -4,5 +4,4 @@
 ### Outlast
 
 
-
-![Link for Source Code](https://github.com/Archaicxavier/Outlast)
+[Link for Source Code](https://github.com/Archaicxavier/Outlast)
